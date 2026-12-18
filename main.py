@@ -19,6 +19,9 @@ def mostrar_mensaje_principal():
 
 def mostrar_mensaje_desarrollo():
     print("Nueva funcionalidad en desarrollo")
+    
+def mostrar_mensaje_colaborador():
+    print("Cambio realizado por el desarrollador B")
 
 
 saludar()
@@ -27,3 +30,4 @@ mostrar_estado()
 mostrar_version()
 mostrar_mensaje_principal()
 mostrar_mensaje_desarrollo()
+mostrar_mensaje_colaborador()
