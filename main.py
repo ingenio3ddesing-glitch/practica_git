@@ -7,7 +7,7 @@ def despedir():
 
 
 def mostrar_estado():
-    print("Programa finalizado correctamente")
+    print("Programa en desarrollo y pruebas")
     
 def mostrar_version():
     print("Versión de desarrollo")
