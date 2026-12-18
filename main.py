@@ -11,8 +11,12 @@ def mostrar_estado():
     
 def mostrar_version():
     print("Versión de desarrollo")
+    
+def mostrar_mensaje_principal():
+    print("Versión estable del programa")
 
 saludar()
 despedir()
 mostrar_estado()
 mostrar_version()
+mostrar_mensaje_principal()
