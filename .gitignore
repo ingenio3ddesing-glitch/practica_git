@@ -11,3 +11,5 @@ venv/
 
 # Archivos temporales de pruebas
 .pytest_cache/
+
+archivo_demo.txt
