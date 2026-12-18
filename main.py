@@ -8,15 +8,23 @@ def despedir():
 
 def mostrar_estado():
     print("Programa finalizado correctamente")
-    
+
+
 def mostrar_version():
     print("Versión de desarrollo")
-    
+
+
 def mostrar_mensaje_principal():
     print("Versión estable del programa")
+
+
+def mostrar_mensaje_desarrollo():
+    print("Nueva funcionalidad en desarrollo")
+
 
 saludar()
 despedir()
 mostrar_estado()
 mostrar_version()
 mostrar_mensaje_principal()
+mostrar_mensaje_desarrollo()
