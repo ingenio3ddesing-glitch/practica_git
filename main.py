@@ -1,3 +1,5 @@
+from datetime import datetime
+
 def saludar():
     print("Hola, estoy aprendiendo Git")
 
@@ -22,7 +24,11 @@ def mostrar_mensaje_desarrollo():
     
 def mostrar_mensaje_colaborador():
     print("Cambio realizado por el desarrollador B")
-
+    
+def mostrar_fecha_ejecucion():
+    fecha_actual = datetime.now()
+    fecha_formateada = fecha_actual.strftime("%d/%m/%Y")
+    print(f"Fecha de ejecución: {fecha_formateada}")
 
 saludar()
 despedir()
@@ -31,3 +37,4 @@ mostrar_version()
 mostrar_mensaje_principal()
 mostrar_mensaje_desarrollo()
 mostrar_mensaje_colaborador()
+mostrar_fecha_ejecucion()
